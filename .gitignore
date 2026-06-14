@@ -1,0 +1,31 @@
+# Downloaded / generated artifacts (never commit binaries)
+*.deb
+*.zip
+*.AppImage
+*.asar
+*.dmg
+*.exe
+*.node
+
+# Local working dirs from install.sh
+/tmp/zcode-v3-port.*
+v3-extract/
+ZCode.app/
+
+# Backups created on the local system
+resources.backup-*/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+*~
+
+# Secrets — NEVER commit tokens, keys, credentials
+.env
+.env.*
+*.pem
+*.key
+*token*
+credentials*
